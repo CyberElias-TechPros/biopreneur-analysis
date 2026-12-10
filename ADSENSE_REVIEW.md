@@ -1,7 +1,7 @@
 # Why Biopreneur.com.ng Is AdSense-Approved — A Full Reviewer's Audit
 *Written as an AdSense policy-reviewer walkthrough of every angle of the site, based on the complete scrape of all 1,143 pages (D:\biopreneur\scrape\), the raw HTML, ads.txt, robots.txt, sitemaps, and per-page metrics (site_stats.csv).*
 
-**Publisher ID:** `ca-pub-9125084751180062` · **ads.txt:** present and valid (DIRECT, authorized tag `f08c47fec0942fa0`) · **Ad code:** on 1,143/1,143 pages.
+**Publisher ID:** `ca-pub-9117572925263537` · **ads.txt:** present and valid (DIRECT, authorized tag `f08c47fec0942fa0`) · **Ad code:** on 1,143/1,143 pages.
 
 ---
 
