@@ -26,7 +26,7 @@ Bursty cadence — peaks of 36 posts in a single day (2025‑09‑12), 31 (2025�
 - **Theme:** Astra (Kadence WP) — `class="ast-related-posts"`, Astra comment markup
 - **SEO plugin:** Rank Math (XML sitemaps, BlogPosting + BreadcrumbList + Person + WebSite + WebPage schema on every page)
 - **Cache/CDN:** LiteSpeed (litespeed avatar paths), image format mix .webp/.avif/.jpg
-- **Ads:** Google AdSense, publisher `ca-pub-9125084751180062`, valid `ads.txt` (`google.com, pub-9125084751180062, DIRECT, f08c47fec0942fa0`), `adsbygoogle` script on **100% of 1,143 pages**, ad units injected inline into content in numbered `code-block-1/2/3` positions (top-of-content, mid-content, bottom), plus repeated async loads
+- **Ads:** Google AdSense, publisher `ca-pub-9117572925263537`, valid `ads.txt` (`google.com, pub-9117572925263537, DIRECT, f08c47fec0942fa0`), `adsbygoogle` script on **100% of 1,143 pages**, ad units injected inline into content in numbered `code-block-1/2/3` positions (top-of-content, mid-content, bottom), plus repeated async loads
 - **Meta descriptions:** present on 1,137/1,137 posts, average length 156 characters
 - **robots.txt:** minimal and clean — only `/wp-admin/` disallowed, sitemap declared
 - **Author:** every one of the 1,138 posts by a single author, "Amy Richards" (`/author/biopreneur/`, 114 archive pages). Author bio box + photo in sidebar of every post.

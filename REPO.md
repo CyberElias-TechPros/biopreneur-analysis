@@ -42,4 +42,4 @@ npm run typecheck        # Astro/TypeScript diagnostics
 npm run test:listening   # Listening Room regression suite (mocked Web Speech engine)
 ```
 
-To preview the 3 reserved-height zero-CLS AdSense slots (`ca-pub-9124992249317290`) on any article before flipping `PUBLIC_ADSENSE_LIVE=true`, append `?ads=preview` to an article URL.
+To preview the 3 reserved-height zero-CLS AdSense slots (`ca-pub-9117572925263537`) on any article before flipping `PUBLIC_ADSENSE_LIVE=true`, append `?ads=preview` to an article URL.

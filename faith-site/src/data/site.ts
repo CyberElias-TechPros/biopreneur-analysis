@@ -132,7 +132,7 @@ export const SITE = {
   ],
   foundedYear: 2026,
   adsense: {
-    publisherId: 'ca-pub-9124992249317290',
+    publisherId: 'ca-pub-9117572925263537',
     sellerId: 'f08c47fec0942fa0',
     /**
      * Placement mode is **Auto ads**: the loader script is on every page and
